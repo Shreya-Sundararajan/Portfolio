@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shreya Sundararajan // Whimsical Floral Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Emilys+Candy&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+tailwind.config={theme:{extend:{colors:{garden:{blush:'#E0AEBA',tulip:'#D17484',rose:'#8B263E',olive:'#786825',deep:'#292800',cream:'#FDF8F9',petalLight:'#F7E7EB',card:'rgba(255,252,253,0.85)'}},fontFamily:{hand:['Emilys Candy','cursive'],quirky:['Emilys Candy','cursive'],sans:['Emilys Candy','cursive']}}}}
+</script>
+<style>
+body{background-color:#FDF8F9;color:#292800;font-family:'Emilys Candy',cursive;font-size:.97rem;line-height:1.62;letter-spacing:.02em;overflow-x:hidden}
+h1,h2,h3,.font-hand{letter-spacing:.03em;line-height:1.25}
+.font-quirky{letter-spacing:.02em;line-height:1.6}
+.floral-title-gradient{background:linear-gradient(135deg,#8B263E 0%,#D17484 55%,#786825 100%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;line-height:1.2}
+.grainy-scroll-bg{background:linear-gradient(180deg,#FDF8F9 0%,#F9E6EB 34%,#E0AEBA 66%,#B84A63 86%,#7A1E35 100%);min-height:100vh;position:relative}
+.grain-overlay{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:1;opacity:.34;mix-blend-mode:overlay;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.whimsical-card{transition:all .4s cubic-bezier(.34,1.56,.64,1);backdrop-filter:blur(10px)}
+.whimsical-card:hover{transform:translateY(-6px) scale(1.01);box-shadow:0 18px 35px -10px rgba(139,38,62,.18),0 0 0 2px #D17484}
+@keyframes floatSlow{0%,100%{transform:translateY(0) rotate(0)}50%{transform:translateY(-8px) rotate(3deg)}}
+.float-flower{animation:floatSlow 6s ease-in-out infinite}
+.float-flower-delayed{animation:floatSlow 7.5s ease-in-out 2s infinite}
+.deco{position:absolute;pointer-events:none;height:auto;object-fit:contain;filter:drop-shadow(0 6px 10px rgba(139,38,62,.15))}
+.washi-tape{background-color:rgba(224,174,186,.45);border-left:2px dashed rgba(139,38,62,.25);border-right:2px dashed rgba(139,38,62,.25);backdrop-filter:blur(2px)}
+.brand-name,.brand-sub{line-height:1!important;display:block}
+.brand-sub{margin-top:2px}
+::-webkit-scrollbar{width:8px}::-webkit-scrollbar-track{background:#F7E7EB}
+::-webkit-scrollbar-thumb{background:linear-gradient(180deg,#D17484,#8B263E);border-radius:9999px}
+</style>
+</head>
+<body class="relative grainy-scroll-bg text-garden-deep antialiased selection:bg-garden-tulip selection:text-white">
+<div class="grain-overlay" aria-hidden="true"></div>
+<div class="fixed -top-24 -left-24 w-96 h-96 bg-garden-blush/40 rounded-full blur-3xl pointer-events-none z-0"></div>
+<div class="fixed top-1/3 -right-28 w-96 h-96 bg-garden-tulip/20 rounded-full blur-3xl pointer-events-none z-0"></div>
+
+<!-- Fixed floral accents (transparent PNGs) -->
+<img src="images/lily-pink.png" alt="" class="fixed top-20 right-2 sm:right-6 w-32 sm:w-40 pointer-events-none z-0 float-flower opacity-90">
+<img src="images/vine.png" alt="" class="fixed top-24 left-0 w-16 sm:w-20 pointer-events-none z-0 opacity-90 hidden md:block">
+<img src="images/lotus.png" alt="" class="fixed bottom-6 left-3 sm:left-8 w-24 sm:w-32 pointer-events-none z-0 float-flower-delayed opacity-90 hidden sm:block">
+
+<nav class="sticky top-0 z-40 bg-garden-cream/85 backdrop-blur-md border-b border-garden-blush/60">
+<div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="flex items-center justify-between py-3">
+<a href="#about" class="group">
+<span class="brand-name font-hand font-bold text-2xl sm:text-[1.7rem] text-garden-deep group-hover:text-garden-rose transition-colors">Shreya Sundararajan</span>
+<span class="brand-sub text-garden-rose text-xs sm:text-sm font-quirky tracking-wide">UT Dallas Computer Science</span>
+</a>
+<div class="hidden md:flex items-center space-x-6 text-sm font-quirky text-garden-deep/85">
+<a href="#about" class="hover:text-garden-rose transition-colors">About</a>
+<a href="#hackathons" class="hover:text-garden-rose transition-colors">Hackathons</a>
+<a href="#projects" class="hover:text-garden-rose transition-colors">Projects</a>
+<a href="#community" class="hover:text-garden-rose transition-colors">Community</a>
+<a href="#experience" class="hover:text-garden-rose transition-colors">Experience</a>
+<a href="#contact" class="px-4 py-1.5 rounded-full bg-garden-rose text-white hover:bg-garden-tulip transition-all shadow-sm">Say Hello</a>
+</div>
+<button id="mobileMenuBtn" class="md:hidden text-garden-rose p-2.5 rounded-xl bg-garden-petalLight focus:outline-none"><i class="fa-solid fa-bars text-lg"></i></button>
+</div>
+</div>
+<div id="mobileMenu" class="hidden md:hidden bg-garden-cream border-b border-garden-blush px-6 pt-3 pb-5 space-y-3 text-sm font-quirky">
+<a href="#about" class="block hover:text-garden-rose">About</a>
+<a href="#hackathons" class="block hover:text-garden-rose">Hackathons</a>
+<a href="#projects" class="block hover:text-garden-rose">Projects</a>
+<a href="#community" class="block hover:text-garden-rose">Community</a>
+<a href="#experience" class="block hover:text-garden-rose">Experience</a>
+<a href="#contact" class="inline-block px-5 py-2 rounded-full bg-garden-rose text-white">Say Hello</a>
+</div>
+</nav>
+
+<main class="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 space-y-20 py-10">
+
+<section id="about" class="pt-4 sm:pt-8">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+<div class="lg:col-span-7 space-y-5">
+<div class="inline-flex items-center bg-garden-petalLight border border-garden-blush px-4 py-1 rounded-full text-xs sm:text-sm font-quirky text-garden-rose shadow-sm">Developer • Community Builder • STEM Advocate</div>
+<div class="space-y-2">
+<p class="font-hand text-2xl sm:text-3xl text-garden-olive">Hi there, I’m Shreya!</p>
+<h3 class="text-3xl sm:text-5xl font-hand font-bold floral-title-gradient">Building thoughtful tech &amp; welcoming spaces.</h3>
+</div>
+<p class="text-garden-rose font-quirky text-sm sm:text-base bg-white/75 border-l-4 border-garden-tulip px-4 py-2 rounded-r-2xl">CS Student @ UT Dallas &nbsp;•&nbsp; 2x Devpost Hackathon Winner &nbsp;•&nbsp; STEM Mentor</p>
+<p class="text-garden-deep/85 text-sm sm:text-base font-quirky leading-relaxed">I love empowering others through technology, creating free learning resources, and fostering warm, inclusive communities. From co-founding grassroots STEM mentorship initiatives to competing in 8+ hackathons and building full-stack &amp; ML apps—I’m always excited to make things that help people bloom.</p>
+<div class="flex flex-wrap gap-3 pt-2 text-sm font-quirky">
+<a href="#projects" class="px-6 py-2.5 rounded-full bg-garden-rose text-white hover:bg-garden-tulip transition-all shadow-md shadow-garden-rose/20 flex items-center space-x-2"><span>Explore My Projects</span><i class="fa-solid fa-arrow-right text-xs"></i></a>
+<a href="#community" class="px-6 py-2.5 rounded-full bg-white border-2 border-garden-olive/40 text-garden-olive hover:bg-garden-olive hover:text-white transition-all flex items-center space-x-2"><i class="fa-solid fa-seedling"></i><span>Community &amp; Advocacy</span></a>
+</div>
+</div>
+
+<div class="lg:col-span-5">
+<div class="bg-garden-card border-2 border-garden-blush rounded-[2rem] p-6 relative space-y-4 shadow-xl shadow-garden-blush/30 whimsical-card">
+<div class="w-28 h-6 washi-tape mx-auto -mt-9 mb-2 rounded-sm transform -rotate-2"></div>
+<div class="flex justify-between items-center text-xs font-quirky text-garden-rose border-b border-garden-blush/60 pb-3">
+<span class="font-bold tracking-wide">AT A GLANCE</span>
+<span class="bg-garden-petalLight px-3 py-0.5 rounded-full">Always Learning</span>
+</div>
+<div class="bg-garden-petalLight/65 border border-garden-blush rounded-2xl p-4 flex items-center justify-between gap-3 overflow-hidden">
+<div class="space-y-1">
+<span class="font-hand text-xl font-bold text-garden-rose block">Field Notes</span>
+<p class="font-quirky text-sm text-garden-deep/80 leading-snug">Blending curiosity in code, community mentorship, and creative baking in Dallas, TX.</p>
+</div>
+<img src="images/lily-spotted.png" alt="Spotted pink lily" class="w-24 h-24 object-contain shrink-0">
+</div>
+<div class="bg-white/90 border border-garden-blush/70 rounded-2xl p-4 text-sm font-quirky space-y-2">
+<div class="flex justify-between"><span class="text-garden-deep/75">Education</span><span class="text-garden-rose font-bold">UT Dallas (B.S. CS)</span></div>
+<div class="flex justify-between"><span class="text-garden-deep/75">Hackathons</span><span class="text-garden-olive font-bold">8+ Joined • 2 Wins</span></div>
+<div class="flex justify-between"><span class="text-garden-deep/75">Leadership</span><span class="font-semibold">Women in STEM Texas</span></div>
+<div class="flex justify-between"><span class="text-garden-deep/75">Baking Venture</span><span class="text-garden-tulip font-bold">Lune Cookies Founder</span></div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section id="hackathons" class="space-y-6 relative">
+<img src="images/lotus-stems.png" alt="" class="deco hidden lg:block -right-10 -top-24 w-28 opacity-90 z-0">
+<div class="border-b-2 border-garden-blush/60 pb-4 relative z-10">
+<span class="text-xs font-quirky uppercase tracking-wider text-garden-olive">Sprint Builds &amp; Wins</span>
+<h2 class="text-3xl sm:text-4xl font-hand font-bold mt-0.5">Hackathons &amp; Devpost Track Record</h2>
+<p class="text-garden-deep/75 font-quirky text-sm mt-1">Participated in 8+ hackathons with 2 official Devpost victories.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 relative z-10">
+<div class="bg-garden-card border-2 border-garden-tulip rounded-3xl p-6 whimsical-card group">
+<div class="inline-flex items-center bg-garden-tulip text-white text-xs font-quirky px-3 py-1 rounded-full mb-3 shadow-sm"><i class="fa-solid fa-trophy mr-1.5"></i> 1st Place Winner</div>
+<div class="text-xs font-quirky text-garden-olive mb-1">Summer of Coding @ EmpowerHer Roseville</div>
+<h3 class="text-xl font-hand font-bold group-hover:text-garden-rose transition-colors">BuildHER Finance</h3>
+<p class="text-garden-deep/85 font-quirky text-sm mt-2">A budgeting &amp; financial literacy app designed to help female-owned businesses manage finances with confidence. Earned 1st place for <strong>Best Business</strong>.</p>
+<div class="mt-4 pt-3 border-t border-garden-blush/60 flex flex-wrap gap-2 text-xs font-quirky">
+<span class="bg-garden-petalLight text-garden-rose px-3 py-0.5 rounded-full">JavaScript</span>
+<span class="bg-garden-petalLight text-garden-rose px-3 py-0.5 rounded-full">HTML/CSS</span>
+<span class="bg-garden-olive/15 text-garden-olive px-3 py-0.5 rounded-full">1st Place Award</span>
+</div>
+</div>
+<div class="bg-garden-card border-2 border-garden-blush rounded-3xl p-6 whimsical-card group">
+<div class="inline-flex items-center bg-garden-rose text-white text-xs font-quirky px-3 py-1 rounded-full mb-3 shadow-sm"><i class="fa-solid fa-award mr-1.5"></i> Devpost Winner</div>
+<div class="text-xs font-quirky text-garden-tulip mb-1">Devpost Hackathon</div>
+<h3 class="text-xl font-hand font-bold group-hover:text-garden-rose transition-colors">Devpost Track Winner Project</h3>
+<p class="text-garden-deep/85 font-quirky text-sm mt-2">Award-winning project submission crafted during fast-paced hackathon sprints, focusing on intuitive design and meaningful real-world utility.</p>
+<div class="mt-4 pt-3 border-t border-garden-blush/60 flex flex-wrap gap-2 text-xs font-quirky">
+<span class="bg-garden-petalLight text-garden-rose px-3 py-0.5 rounded-full">Hackathon Build</span>
+<span class="bg-garden-olive/15 text-garden-olive px-3 py-0.5 rounded-full">Devpost Verified</span>
+</div>
+</div>
+<div class="bg-gradient-to-br from-garden-petalLight to-white border-2 border-garden-olive/35 rounded-3xl p-6 whimsical-card flex flex-col justify-between">
+<div>
+<div class="inline-flex bg-garden-olive text-white text-xs font-quirky px-3 py-1 rounded-full mb-3">Builder Mindset</div>
+<h3 class="text-xl font-hand font-bold">8+ Hackathons Participated</h3>
+<p class="text-garden-deep/85 font-quirky text-sm mt-2">Hackathons are my favorite creative playground—bringing rapid prototyping, joyful teamwork, and creative problem-solving to every weekend build.</p>
+</div>
+<div class="mt-4 pt-3 border-t border-garden-blush/60 flex items-center justify-between text-xs font-quirky text-garden-olive">
+<span>RAPID INNOVATION &amp; TEAMWORK</span>
+<img src="images/clover.png" alt="Four-leaf clover" class="w-7 h-7 object-contain">
+</div>
+</div>
+</div>
+</section>
+
+<section id="projects" class="space-y-6 relative">
+<img src="images/lily-watercolor.png" alt="" class="deco hidden lg:block -left-24 -top-16 w-32 opacity-90 z-0 float-flower">
+<div class="border-b-2 border-garden-blush/60 pb-4 relative z-10">
+<span class="text-xs font-quirky uppercase tracking-wider text-garden-tulip">Crafted With Care</span>
+<h2 class="text-3xl sm:text-4xl font-hand font-bold mt-0.5">Featured Projects</h2>
+<p class="text-garden-deep/75 font-quirky text-sm mt-1">Selected technical builds across Machine Learning, Web Apps, and EdTech platforms.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6 relative z-10">
+<div class="bg-garden-card border-2 border-garden-blush rounded-3xl whimsical-card p-6 flex flex-col justify-between gap-3">
+<div class="space-y-2">
+<div class="flex justify-between items-center text-xs font-quirky"><span class="text-garden-rose bg-garden-petalLight px-3 py-0.5 rounded-full">Financial Tech</span><span class="text-garden-olive">2026</span></div>
+<h3 class="text-xl font-hand font-bold">BuildHER Finance</h3>
+<p class="text-garden-deep/85 font-quirky text-sm">Budgeting platform tailored for female entrepreneurs with customizable financial tracking and approachable money-management tools.</p>
+</div>
+<div class="flex flex-wrap gap-1.5 text-xs font-quirky pt-3 border-t border-garden-blush/50">
+<span class="bg-white border border-garden-blush text-garden-rose px-3 py-0.5 rounded-full">JavaScript</span>
+<span class="bg-white border border-garden-blush text-garden-rose px-3 py-0.5 rounded-full">HTML5 / CSS3</span>
+</div>
+</div>
+<div class="bg-garden-card border-2 border-garden-blush rounded-3xl whimsical-card p-6 flex flex-col justify-between gap-3">
+<div class="space-y-2">
+<div class="flex justify-between items-center text-xs font-quirky"><span class="text-garden-olive bg-garden-olive/15 px-3 py-0.5 rounded-full">Machine Learning</span><span class="text-garden-olive">2025</span></div>
+<h3 class="text-xl font-hand font-bold">Disease Prediction Model</h3>
+<p class="text-garden-deep/85 font-quirky text-sm">Built a Naive Bayes Machine Learning model predicting potential diseases from symptom patterns, reaching <strong>80% accuracy</strong> for early detection awareness.</p>
+</div>
+<div class="flex flex-wrap gap-1.5 text-xs font-quirky pt-3 border-t border-garden-blush/50">
+<span class="bg-white border border-garden-olive/30 text-garden-olive px-3 py-0.5 rounded-full">Python</span>
+<span class="bg-white border border-garden-olive/30 text-garden-olive px-3 py-0.5 rounded-full">Naive Bayes</span>
+<span class="bg-white border border-garden-olive/30 text-garden-olive px-3 py-0.5 rounded-full">Scikit-Learn</span>
+</div>
+</div>
+<div class="bg-garden-card border-2 border-garden-blush rounded-3xl whimsical-card p-6 flex flex-col justify-between gap-3">
+<div class="space-y-2">
+<div class="flex justify-between items-center text-xs font-quirky"><span class="text-garden-tulip bg-garden-petalLight px-3 py-0.5 rounded-full">EdTech Platform</span><span class="text-garden-olive">2025</span></div>
+<h3 class="text-xl font-hand font-bold">FutureEd</h3>
+<p class="text-garden-deep/85 font-quirky text-sm">Created an educational resource platform helping students discover career paths that fit them, set goals, and access free learning tools.</p>
+</div>
+<div class="flex flex-wrap gap-1.5 text-xs font-quirky pt-3 border-t border-garden-blush/50">
+<span class="bg-white border border-garden-blush text-garden-tulip px-3 py-0.5 rounded-full">Web Platform</span>
+<span class="bg-white border border-garden-blush text-garden-tulip px-3 py-0.5 rounded-full">Career Tools</span>
+</div>
+</div>
+</div>
+</section>
+
+<section id="community" class="bg-gradient-to-br from-garden-petalLight/95 via-white/95 to-garden-blush/60 border-2 border-garden-tulip/70 rounded-[2.25rem] p-8 sm:p-10 relative overflow-hidden whimsical-card shadow-lg">
+<img src="images/lilypads.png" alt="Waterlily and lily pads" class="deco -bottom-2 -right-2 w-32 sm:w-40 opacity-95">
+<div class="relative z-10 space-y-4">
+<div class="inline-flex bg-white border border-garden-tulip px-4 py-1 rounded-full text-xs font-quirky text-garden-rose shadow-sm">Community &amp; Mentorship</div>
+<h2 class="text-3xl sm:text-4xl font-hand font-bold">Women in STEM Texas &amp; Helping Others Grow</h2>
+<p class="text-garden-deep/85 font-quirky text-sm sm:text-base max-w-3xl">I love to teach, help others, and create a welcoming space for everyone. Together with my friend, I co-founded <strong>Women in STEM Texas</strong>—a grassroots student movement dedicated to supporting younger women interested in STEM through free learning resources, hands-on workshops, and community building.</p>
+<div class="bg-white/95 border border-garden-blush rounded-2xl p-5 space-y-3 max-w-2xl shadow-sm">
+<div class="flex flex-wrap items-center justify-between gap-3">
+<span class="font-hand font-bold text-garden-rose text-xl">Women in STEM Texas Initiative</span>
+<a href="https://instagram.com/womeninstemtexas" target="_blank" rel="noopener" class="px-4 py-1.5 rounded-full bg-garden-rose text-white text-xs font-quirky hover:bg-garden-tulip transition-colors flex items-center space-x-2 shadow-sm"><i class="fa-brands fa-instagram"></i><span>Follow on Instagram</span></a>
+</div>
+<p class="text-garden-deep/80 font-quirky text-sm">Curated free study resources, hosted introductory workshops, and built a supportive peer circle to help young women feel confident stepping into science and tech fields.</p>
+</div>
+</div>
+</section>
+
+<section id="experience" class="space-y-6">
+<div class="border-b-2 border-white/45 pb-4">
+<span class="text-xs font-quirky uppercase tracking-wider text-garden-cream">Ventures &amp; Campus Life</span>
+<h2 class="text-3xl sm:text-4xl font-hand font-bold text-white mt-0.5">Experience &amp; Leadership</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div class="bg-white/92 border-2 border-garden-blush rounded-3xl whimsical-card p-6 space-y-3 shadow-lg">
+<div class="flex justify-between items-start gap-2">
+<div><span class="text-xs font-quirky text-garden-tulip uppercase tracking-wide">Founder &amp; Baker</span><h3 class="text-xl font-hand font-bold mt-0.5">Lune Cookies</h3></div>
+<span class="text-xs font-quirky bg-garden-petalLight text-garden-rose px-3 py-0.5 rounded-full whitespace-nowrap">Apr 2025 – July 2026</span>
+</div>
+<p class="text-garden-deep/85 font-quirky text-sm">Launched a home-based cottage cookie brand with an <strong>87% profit margin</strong>. Used profits to donate large-scale cookie orders for Liberty High School teacher &amp; staff appreciation events to give back to the school community.</p>
+</div>
+<div class="bg-white/92 border-2 border-garden-blush rounded-3xl whimsical-card p-6 space-y-3 shadow-lg">
+<div class="flex justify-between items-start gap-2">
+<div><span class="text-xs font-quirky text-garden-olive uppercase tracking-wide">Social Media &amp; Outreach</span><h3 class="text-xl font-hand font-bold mt-0.5">Callio Marketing &amp; MediSec</h3></div>
+<span class="text-xs font-quirky bg-garden-olive/15 text-garden-olive px-3 py-0.5 rounded-full whitespace-nowrap">2024 – 2026</span>
+</div>
+<p class="text-garden-deep/85 font-quirky text-sm">Executed social media strategies for Southampton Rotary Club and designed educational graphics &amp; campaigns raising healthcare cybersecurity awareness for MediSec.</p>
+</div>
+</div>
+<div class="bg-white/92 border-2 border-garden-olive/30 rounded-3xl p-6 space-y-3 shadow-lg">
+<h3 class="text-xl font-hand font-bold">UT Dallas Campus Organization</h3>
+<div class="max-w-md bg-garden-petalLight/75 p-4 rounded-2xl border border-garden-blush">
+<span class="text-garden-rose block font-hand font-bold text-xl">Sports Analytics Club</span>
+<span class="text-garden-deep/80 font-quirky text-sm">Marketing Team • UT Dallas</span>
+</div>
+</div>
+</section>
+
+<section id="contact" class="bg-garden-deep text-garden-cream rounded-[2.25rem] p-8 sm:p-12 text-center space-y-5 shadow-xl relative overflow-hidden">
+<div class="inline-flex bg-garden-rose/40 border border-garden-blush/40 px-4 py-1 rounded-full text-xs font-quirky text-garden-blush">Let’s Connect</div>
+<h2 class="text-3xl sm:text-4xl font-hand font-bold text-white">Let’s Build &amp; Collaborate Together!</h2>
+<p class="text-garden-blush/90 font-quirky text-sm sm:text-base max-w-xl mx-auto">Interested in working together, hackathons, STEM workshops, baking recipes, or chatting about computer science? I’d love to hear from you!</p>
